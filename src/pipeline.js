@@ -11,6 +11,7 @@ const { writeOutput } = require('./writer');
  * @param {function} callback - callback(err, result)
  */
 function runPipeline(inputPath, outputPath, callback) {
+  if (typeof callback !== 'function') return;
   processFile(inputPath, function (err, fileResult) {
     if (err) {
       callback(err);

@@ -6,6 +6,7 @@
  * @param {function} callback - callback(err, result)
  */
 function transform(data, callback) {
+  if (typeof callback !== 'function') return;
   setTimeout(function () {
     if (!data || typeof data.content !== 'string') {
       callback(new Error('Invalid data: missing content'));

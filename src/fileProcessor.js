@@ -13,6 +13,7 @@ const files = {
  * @param {function} callback - callback(err, result)
  */
 function processFile(path, callback) {
+  if (typeof callback !== 'function') return;
   // Level 1: validate the path
   setTimeout(function () {
     if (typeof path !== 'string' || path.length === 0) {

@@ -9,6 +9,7 @@ const outputStore = {};
  * @param {function} callback - callback(err, result)
  */
 function writeOutput(path, data, callback) {
+  if (typeof callback !== 'function') return;
   setTimeout(function () {
     if (typeof path !== 'string' || path.length === 0) {
       callback(new Error('Invalid output path'));
