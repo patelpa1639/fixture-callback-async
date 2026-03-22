@@ -1,0 +1,11 @@
+{
+  "name": "fixture-callback-async",
+  "version": "1.0.0",
+  "description": "Test fixture: callback-based source with async/await tests (all tests should fail)",
+  "scripts": {
+    "test": "jest --no-cache"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
